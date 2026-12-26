@@ -1,0 +1,33 @@
+{
+ "n": 4645,
+ "name": "Home Drones Planner",
+ "function": "Local home drones planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#72efdd",
+ "layout": "stack",
+ "port": 46450,
+ "defaults": [
+  38.0,
+  9.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned drone builds",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"30\" cy=\"30\" r=\"14\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"30\" r=\"14\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><circle cx=\"30\" cy=\"90\" r=\"14\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><circle cx=\"90\" cy=\"90\" r=\"14\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"5\"/><path d=\"M40 40 L80 80 M80 40 L40 80\" stroke=\"#72efdd\" stroke-width=\"5\"/><rect x=\"50\" y=\"50\" width=\"20\" height=\"20\" rx=\"5\" fill=\"#72efdd\"/></svg>"
+}
